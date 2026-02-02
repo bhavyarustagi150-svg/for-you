@@ -1,0 +1,67 @@
+/* This resets margins and centers everything on the screen */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffebee; /* Soft pink background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* The white card container */
+.card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+}
+
+#display-image {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px; /* Gives the 'No' button space to breathe */
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+/* Styles for the 'Yes' button */
+#yes-btn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#yes-btn:hover {
+    transform: scale(1.1); /* Subtle grow effect */
+}
+
+/* Styles for the 'No' button */
+#no-btn {
+    background-color: #f8f9fa;
+    color: #666;
+    position: absolute; /* Allows JS to move it anywhere */
+    transition: all 0.2s ease;
+}
